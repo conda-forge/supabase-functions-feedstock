@@ -1,6 +1,6 @@
 context:
   name: supabase-functions
-  version: "2.34.1"
+  version: "2.34.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/supabase_functions/supabase_functions-${{ version }}.tar.gz
-  sha256: 873947ae6015be3bca68bf6da6eab58ae0b24b19ff9136ba31b07ad38a730d98
+  sha256: 7a87ce6cb7eccc996cd5da8028cf0e55bfdec91b83c4116431eac5b6a9947715
 
 build:
   number: 0
